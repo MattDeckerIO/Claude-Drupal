@@ -188,3 +188,4 @@ Say "Breaking changes: none identified" only after actually doing phase 6.
 - Never bump a major version without asking.
 - Never bundle unrelated feature config into the security commit — that was
   phase 1's job.
+- Never include authoring information in a commit message.
