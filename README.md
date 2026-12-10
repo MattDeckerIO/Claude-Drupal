@@ -12,6 +12,9 @@ packaged as a plugin.
 /plugin install drupal-kit@mattdeckerio
 ```
 Select **Install for you (user scope)** to enable it in every project.
+```
+/drupal-kit:statusline
+```
 
 ## Error Message:
 You may see an error message:
