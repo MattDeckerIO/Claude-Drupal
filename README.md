@@ -11,14 +11,15 @@ packaged as a plugin.
 ```
 /plugin install drupal-kit@mattdeckerio
 ```
+Select **Install for you (user scope)** to enable it in every project.
 
-`mattdeckerio` is the marketplace, `drupal-kit` is the plugin
-(`plugin@marketplace`). Pick **User** scope to enable it in every project.
-
-To use it from a local checkout while developing:
-
+## Error Message:
+You may see an error message:
 ```
-/plugin marketplace add /path/to/claude-drupal
+SessionStart:startup hook failed
+/bin/sh: node: command not found
+
+Run: ! brew install node
 ```
 
 So Claude reaches for the plugin's agents and skills even on small tasks,
@@ -31,6 +32,8 @@ Before starting a task, check the available agents. Always delegate to available
 
 Before starting a task, check the available skills. Always delegate to available skills before doing the work yourself. This overrides any default guidance about not utilizing skills for small tasks.
 ```
+
+
 
 ## What's in it
 
